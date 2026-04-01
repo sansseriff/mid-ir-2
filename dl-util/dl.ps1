@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 
 # IMPORTANT: This value is set by initialize_repo.sh during bootstrap.
 # Do not edit manually unless you know what you're doing.
-$RepoUrl = "https://github.com/sansseriff/mid-ir.git"
+$RepoUrl = "https://github.com/sansseriff/mid-ir-2.git"
 
 if ([string]::IsNullOrWhiteSpace($RepoUrl) -or $RepoUrl -eq "__REPO_URL__") {
     Write-Error "Repo URL is not configured. Ask the repo owner to run the bootstrap script."

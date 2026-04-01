@@ -1,1 +1,1 @@
-https://github.com/sansseriff/mid-ir.git
+https://github.com/sansseriff/mid-ir-2.git
